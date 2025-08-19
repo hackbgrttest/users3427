@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sublen Desk</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+        :root {
+            --bg-color: #2c3e50;
+            --card-bg-color: #34495e;
+            --text-color: #ecf0f1;
+            --highlight-color: #2ecc71;
+            --border-color: #4a657c;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 600px;
+            padding: 30px;
+            background-color: var(--card-bg-color);
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            border: 1px solid var(--border-color);
+        }
+
+        h1 {
+            color: var(--highlight-color);
+            font-weight: 600;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1rem;
+            margin-bottom: 25px;
+        }
+
+        .code-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .code-box {
+            background-color: #4a657c;
+            color: var(--text-color);
+            font-size: 2rem;
+            font-weight: 600;
+            padding: 15px;
+            border-radius: 10px;
+            min-width: 60px;
+            text-align: center;
+            box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+
+        .code-box:hover {
+            transform: translateY(-5px);
+            background-color: #5b768c;
+        }
+        
+        @media (max-width: 480px) {
+            .code-box {
+                font-size: 1.5rem;
+                padding: 10px;
+            }
+
+            .code-container {
+                gap: 10px;
+            }
+
+            h1 {
+                font-size: 1.2rem;
+            }
+
+            p {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Your phone password is correct!</h1>
+        <p>The code for pairing and connecting your next device is on the ABFG platform:</p>
+        <div class="code-container">
+            <div class="code-box">297</div>
+            <div class="code-box">480</div>
+            <div class="code-box">427</div>
+        </div>
+    </div>
+
+</body>
+</html>
